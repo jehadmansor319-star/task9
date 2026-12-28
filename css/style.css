@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+}
+body {
+  background: #fff;
+  color: #2e1065;
+}
+
+/* body {
+  background: #f3efff;
+  color: #2e1065;
+} */
+.page {
+  max-width: 900px;
+  min-height: 120vh;
+  margin: 30px auto;
+  padding: 40px 50px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(109, 40, 217, 0.2);
+}
+/* .page {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px 60px;
+  background: #fff;
+  border-radius: 0;
+  box-shadow: none;
+} */
+/* .page {
+  max-width: 560px;
+  margin: 40px auto;
+  padding: 28px 22px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(109, 40, 217, 0.2);
+} */
+
+h1 {
+  text-align: center;
+  font-size: 32px;
+  color: #4c1d95;
+}
+
+.subtitle {
+  text-align: center;
+  color: #7c6aae;
+  margin: 8px 0 24px;
+}
+
+/* خانة الإضافة */
+.add-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+#todoInput {
+  flex: 1;
+  padding: 14px;
+  border: 2px solid #ddd6fe;
+  border-radius: 12px;
+  font-size: 16px;
+  outline: none;
+}
+
+#todoInput:focus {
+  border-color: #9333ea;
+}
+
+#addBtn {
+  border: 0;
+  border-radius: 12px;
+  padding: 0 24px;
+  background: linear-gradient(160deg, #6d28d9, #9333ea);
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* الفلاتر */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.filter {
+  border: 0;
+  border-radius: 999px;
+  padding: 8px 16px;
+  background: #ede9fe;
+  color: #4c1d95;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.filter.active {
+  background: #6d28d9;
+  color: #fff;
+}
+
+#clearCompleted {
+  border: 0;
+  background: none;
+  color: #ec4899;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* قائمة المهام */
+#list {
+  list-style: none;
+  padding: 0;
+}
+
+#list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f5f3ff;
+  border: 1px solid #ddd6fe;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+
+#list li span {
+  flex: 1;
+}
+
+#list li.completed span {
+  text-decoration: line-through;
+  color: #a78bfa;
+}
+
+.delete-btn {
+  border: 0;
+  border-radius: 8px;
+  padding: 6px 10px;
+  background: #ec4899;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* رسالة لا توجد مهام */
+.empty {
+  text-align: center;
+  color: #7c6aae;
+  padding: 36px 0;
+}
+
+.empty-icon {
+  font-size: 44px;
+  color: #c4b5fd;
+  margin-bottom: 10px;
+}
+
+.remaining {
+  text-align: center;
+  color: #5b4a8a;
+  font-weight: bold;
+  margin-top: 16px;
+}
